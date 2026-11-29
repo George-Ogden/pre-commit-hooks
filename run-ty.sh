@@ -23,7 +23,7 @@ if ! which -s uv && which -s pip; then
 	pip install uv -qqq
 fi
 
-uv sync --group "$DEPENDENCY_GROUP" --inexact || true
+uv sync --group "$DEPENDENCY_GROUP" --inexact --no-default-groups || true
 uv tool install ty
 
 uv run --no-sync ty check "${TY_ARGS[@]}"

@@ -4,6 +4,6 @@ repos:
     hooks:
       - id: ty-check
         args: [
-            --ignore, unresolved-import,
+            --ignore, import-not-found,
             tests/ty/test_data/import_error,
           ]
